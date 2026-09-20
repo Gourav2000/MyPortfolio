@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Deployed to GitHub Pages at /MyPortfolio/
+// Deployed to custom domain at root (see CNAME)
 export default defineConfig({
-  base: '/MyPortfolio/',
+  base: '/',
   plugins: [react()],
   build: {
     chunkSizeWarningLimit: 1500,
