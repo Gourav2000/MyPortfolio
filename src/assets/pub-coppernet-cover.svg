@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Consolas, 'Courier New', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e20"/>
+      <stop offset="1" stop-color="#1a0f12"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a4d"/>
+      <stop offset="1" stop-color="#4dff9d"/>
+    </linearGradient>
+    <linearGradient id="cu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb070"/>
+      <stop offset="1" stop-color="#b8521f"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2444" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- copper ingots -->
+  <g filter="url(#glow)">
+    <path d="M90 270 L130 240 H230 L250 270 Z" fill="url(#cu)"/>
+    <path d="M90 270 H250 V292 H90 Z" fill="#8a3c16"/>
+    <path d="M120 230 L160 200 H260 L280 230 Z" fill="url(#cu)" opacity="0.85"/>
+    <path d="M120 230 H280 V250 H120 Z" fill="#8a3c16" opacity="0.85"/>
+  </g>
+  <text x="90" y="322" font-size="13" fill="#ff8a4d" letter-spacing="2">REFINING PROCESS</text>
+
+  <!-- arrow to network -->
+  <path d="M300 245 H350" stroke="#7c8db0" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M350 238 L362 245 L350 252 Z" fill="#7c8db0"/>
+
+  <!-- neural net -->
+  <g stroke="#4dff9d" stroke-opacity="0.35" stroke-width="1.2">
+    <path d="M390 180 L470 150 M390 180 L470 210 M390 180 L470 270 M390 240 L470 150 M390 240 L470 210 M390 240 L470 270 M390 300 L470 150 M390 300 L470 210 M390 300 L470 270"/>
+    <path d="M470 150 L550 210 M470 210 L550 210 M470 270 L550 210 M470 150 L550 270 M470 210 L550 270 M470 270 L550 270"/>
+  </g>
+  <g fill="#0b1020" stroke="#4dff9d" stroke-width="2.5" filter="url(#glow)">
+    <circle cx="390" cy="180" r="11"/><circle cx="390" cy="240" r="11"/><circle cx="390" cy="300" r="11"/>
+    <circle cx="470" cy="150" r="11"/><circle cx="470" cy="210" r="11"/><circle cx="470" cy="270" r="11"/>
+    <circle cx="550" cy="210" r="11"/><circle cx="550" cy="270" r="11"/>
+  </g>
+  <text x="390" y="340" font-size="13" fill="#4dff9d" letter-spacing="2">DEEP LEARNING</text>
+
+  <!-- LLM bubble -->
+  <rect x="600" y="140" width="150" height="90" rx="14" fill="#0b1020" stroke="#00e5ff" stroke-width="1.5" filter="url(#glow)"/>
+  <path d="M620 230 L612 250 L640 230 Z" fill="#00e5ff"/>
+  <text x="675" y="172" font-size="14" fill="#00e5ff" text-anchor="middle">LLM</text>
+  <rect x="618" y="185" width="114" height="6" rx="3" fill="#1c2a4a"/>
+  <rect x="618" y="199" width="86" height="6" rx="3" fill="#1c2a4a"/>
+  <rect x="618" y="213" width="100" height="6" rx="3" fill="#1c2a4a"/>
+  <text x="675" y="285" font-size="13" fill="#7c8db0" text-anchor="middle" letter-spacing="2">OPTIMIZE</text>
+
+  <!-- venue chip -->
+  <rect x="70" y="60" width="210" height="32" rx="16" fill="none" stroke="#4dff9d" filter="url(#glow)"/>
+  <text x="175" y="81" font-size="13" fill="#4dff9d" text-anchor="middle" letter-spacing="1">ICAART 2026 · MARBELLA</text>
+
+  <text x="70" y="404" font-size="52" font-weight="bold" fill="url(#ttl)" filter="url(#glow)" letter-spacing="6" font-family="Arial, sans-serif">COPPERNET</text>
+  <text x="72" y="428" font-size="15" fill="#7c8db0" letter-spacing="3">HYBRID DEEP LEARNING + LLM OPTIMIZATION</text>
+</svg>

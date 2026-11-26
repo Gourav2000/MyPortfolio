@@ -183,10 +183,13 @@ function ProjectBillboards({ accent }) {
   return (
     <group>
       {feats.map((p, i) => {
-        const x = i === 0 ? -3 : 3
-        const rot = i === 0 ? 0.35 : -0.35
+        // fan the billboards out around the zone centre
+        const off = i - (feats.length - 1) / 2
+        const x = off * 5.2
+        const z = -Math.abs(off) * 1.4
+        const rot = -off * 0.4
         return (
-          <group key={p.title} position={[x, 0, 0]} rotation={[0, rot, 0]}>
+          <group key={p.title} position={[x, 0, z]} rotation={[0, rot, 0]}>
             {[-2.1, 2.1].map((px) => (
               <mesh key={px} position={[px, 2.4, 0]}>
                 <cylinderGeometry args={[0.09, 0.09, 4.8, 8]} />

@@ -8,15 +8,20 @@ import ME from '../assets/me.png'
 import ME_ABOUT from '../assets/me-about.jpg'
 import DEVFORGE_COVER from '../assets/devforge-cover.svg'
 import GLIMPSEDESK_COVER from '../assets/glimpsedesk-cover.svg'
-import IMG_COVID from '../assets/portfolio1.jpg'
-import IMG_DOCSCAN from '../assets/portfolio2.jpg'
-import IMG_S2F from '../assets/portfolio3.jpg'
-import IMG_TOX from '../assets/portfolio4.jpg'
-import IMG_KEYLOG from '../assets/portfolio5.jpg'
-import IMG_WIFI from '../assets/portfolio6.jpg'
-import IMG_CHAT from '../assets/portfolio7.jpg'
-import IMG_MORSE from '../assets/portfolio8.jpg'
-import IMG_AUTOTYPE from '../assets/portfolio9.jpg'
+import THREADKEEPER_COVER from '../assets/threadkeeper-cover.svg'
+import SAFALAI_COVER from '../assets/safalai-cover.svg'
+import PUB_COPPERNET from '../assets/pub-coppernet-cover.svg'
+import PUB_COOLING from '../assets/pub-cooling-cover.svg'
+import PUB_CORROSION from '../assets/pub-corrosion-cover.svg'
+import IMG_COVID from '../assets/cover-covid.svg'
+import IMG_DOCSCAN from '../assets/cover-docscanner.svg'
+import IMG_S2F from '../assets/cover-spring2flask.svg'
+import IMG_TOX from '../assets/cover-toxicity.svg'
+import IMG_KEYLOG from '../assets/cover-keylogger.svg'
+import IMG_CYBERCAL from '../assets/cover-cybercalendar.svg'
+import IMG_FLAME from '../assets/cover-memflamegraph.svg'
+import IMG_CHAT from '../assets/cover-chatapp.svg'
+import IMG_MORSE from '../assets/cover-morse.svg'
 import BADGE_PCA from '../assets/pca.png'
 import BADGE_ACE from '../assets/ace.png'
 import BADGE_AZ900 from '../assets/az900.png'
@@ -137,6 +142,28 @@ export const SECTIONS = {
     accent: '#ff9d00',
     featured: [
       {
+        title: 'ThreadKeeper',
+        desc:
+          'Terminal-native memory system for Claude Code and any MCP client. Session hooks capture transcripts, an LLM ' +
+          'distills them into typed memories (decisions, architecture, conventions, open threads), and nothing ships ' +
+          'without human review. A TUI loadout picker with a live token meter lets you choose exactly what enters the ' +
+          'next session; an MCP server gives mid-session recall. Local-first SQLite + FTS5, no daemon.',
+        tags: ['TypeScript', 'MCP', 'Claude Code', 'SQLite', 'Ink TUI', 'LLM'],
+        github: 'https://github.com/Gourav2000/threadkeeper',
+        image: THREADKEEPER_COVER,
+      },
+      {
+        title: 'Safal AI',
+        desc:
+          'Job-application automation platform. Upload a résumé and Claude parses it into a structured profile; ' +
+          'jobs are ranked by fit, and a Playwright worker auto-fills applications on Greenhouse, Lever and Workday. ' +
+          'Next.js + Supabase frontend and a Dockerised worker, both deployed to Cloud Run via CI. ' +
+          'LLM-driven matching and cover letters are next.',
+        tags: ['Next.js', 'TypeScript', 'Claude API', 'Playwright', 'Supabase', 'Cloud Run'],
+        status: 'Private · In development',
+        image: SAFALAI_COVER,
+      },
+      {
         title: 'DevForge',
         desc:
           'Local-first CLI that keeps your entire codebase queryable in natural language — no API keys, no internet. ' +
@@ -157,15 +184,15 @@ export const SECTIONS = {
       },
     ],
     more: [
+      { title: 'CyberCalendar', desc: 'Cyber-themed desktop calendar skin for Rainmeter with live Google Calendar sync (Lua).', github: 'https://github.com/Gourav2000/CyberCalender', image: IMG_CYBERCAL },
+      { title: 'mem-flamegraph', desc: 'npm package that generates per-function CPU flamegraphs for Node.js apps.', github: 'https://github.com/Gourav2000/mem-flamegraph', image: IMG_FLAME },
       { title: 'Spring2Flask', desc: 'Migration toolkit / bridge between Spring and Flask services.', github: 'https://github.com/Gourav2000/Spring2Flask', image: IMG_S2F },
       { title: 'Api_toxicity', desc: 'Toxicity detection API for user-generated content.', github: 'https://github.com/Gourav2000/Api_toxicity', image: IMG_TOX },
       { title: 'doc_scanner', desc: 'Computer-vision document scanner.', github: 'https://github.com/Gourav2000/doc_scanner', image: IMG_DOCSCAN },
       { title: 'Chat-app using Firebase', desc: 'Realtime chat application on Firebase.', github: 'https://github.com/Gourav2000/Chat-app_using_firebase', image: IMG_CHAT },
       { title: 'Covid-19 Status', desc: 'Live COVID-19 tracking dashboard.', github: 'https://github.com/Gourav2000/Covid-19_status', image: IMG_COVID },
       { title: 'KeyLogger (Python)', desc: 'Security research: keylogger/spyware proof-of-concept.', github: 'https://github.com/Gourav2000/KeyLogger-Spyware--Python', image: IMG_KEYLOG },
-      { title: 'WiFi Password Extraction', desc: 'Windows saved-WiFi credential extraction tool.', github: 'https://github.com/Gourav2000/Windows_Wifi_Password_Extraction', image: IMG_WIFI },
       { title: 'MorseCode Translator', desc: 'Bidirectional Morse code translator.', github: 'https://github.com/Gourav2000/MorseCode_translator', image: IMG_MORSE },
-      { title: 'autotype', desc: 'Automation tool that types for you.', github: 'https://github.com/Gourav2000/autotype', image: IMG_AUTOTYPE },
     ],
   },
 
@@ -182,6 +209,11 @@ export const SECTIONS = {
         status: 'Published',
         year: '2026',
         url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=k5Qjs50AAAAJ&citation_for_view=k5Qjs50AAAAJ:2osOgNQ5qMEC',
+        desc:
+          'A hybrid approach to copper refining that pairs deep learning models of the process with LLM-based ' +
+          'optimization to guide operating decisions.',
+        tags: ['Deep Learning', 'LLMs', 'Optimization', 'Industrial AI'],
+        image: PUB_COPPERNET,
       },
       {
         title: 'Agentic AI for Industrial Cooling Systems: Deep RL-Based Optimization with LLM-Enhanced Decision Support',
@@ -190,6 +222,11 @@ export const SECTIONS = {
         status: 'Accepted',
         year: '2026',
         url: 'https://www.isuw.in/',
+        desc:
+          'Agentic AI for industrial cooling: deep reinforcement learning optimizes system control, while an LLM layer ' +
+          'provides decision support to operators.',
+        tags: ['Agentic AI', 'Deep RL', 'LLMs', 'Energy'],
+        image: PUB_COOLING,
       },
       {
         title: 'Multi-Severity Corrosion Classification Using Computer Vision',
@@ -198,6 +235,10 @@ export const SECTIONS = {
         status: 'Published',
         year: '2024',
         url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=k5Qjs50AAAAJ&citation_for_view=k5Qjs50AAAAJ:qjMakFHDy7sC',
+        desc:
+          'Computer vision approach that classifies corrosion on surfaces into multiple severity levels from images.',
+        tags: ['Computer Vision', 'Classification', 'Deep Learning'],
+        image: PUB_CORROSION,
       },
     ],
     scholar: 'https://scholar.google.com/citations?user=k5Qjs50AAAAJ',

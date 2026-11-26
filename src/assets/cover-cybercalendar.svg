@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Consolas, 'Courier New', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e20"/>
+      <stop offset="1" stop-color="#120a24"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#e8f2ff"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2444" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)" opacity="0.6"/>
+
+  <rect x="150" y="45" width="300" height="270" rx="14" fill="#0b1020" stroke="#00e5ff" stroke-width="2" filter="url(#glow)"/>
+  <text x="300" y="80" font-size="18" fill="#00e5ff" text-anchor="middle" letter-spacing="3">OCTOBER</text>
+  <g font-size="14" text-anchor="middle">
+    <text x="185" y="115" fill="#3a4560">28</text><text x="223" y="115" fill="#3a4560">29</text><text x="261" y="115" fill="#3a4560">30</text><text x="299" y="115" fill="#4db5ff">1</text><text x="337" y="115" fill="#4db5ff">2</text><text x="375" y="115" fill="#4db5ff">3</text><text x="413" y="115" fill="#4db5ff">4</text><text x="185" y="155" fill="#4db5ff">5</text><text x="223" y="155" fill="#4db5ff">6</text><text x="261" y="155" fill="#4db5ff">7</text><text x="299" y="155" fill="#4db5ff">8</text><text x="337" y="155" fill="#4db5ff">9</text><text x="375" y="155" fill="#4db5ff">10</text><text x="413" y="155" fill="#4db5ff">11</text><text x="185" y="195" fill="#4db5ff">12</text><text x="223" y="195" fill="#4db5ff">13</text><text x="261" y="195" fill="#4db5ff">14</text><text x="299" y="195" fill="#4db5ff">15</text><text x="337" y="195" fill="#4db5ff">16</text><text x="375" y="195" fill="#4db5ff">17</text><text x="413" y="195" fill="#4db5ff">18</text><text x="185" y="235" fill="#4db5ff">19</text><text x="223" y="235" fill="#4db5ff">20</text><circle cx="261" cy="230" r="14" fill="#00e5ff" filter="url(#glow)"/><text x="261" y="235" fill="#05060f">21</text><text x="299" y="235" fill="#4db5ff">22</text><text x="337" y="235" fill="#4db5ff">23</text><circle cx="375" cy="230" r="14" fill="#e8f2ff"/><text x="375" y="235" fill="#05060f">24</text><text x="413" y="235" fill="#4db5ff">25</text><text x="185" y="275" fill="#4db5ff">26</text><text x="223" y="275" fill="#4db5ff">27</text><text x="261" y="275" fill="#4db5ff">28</text><text x="299" y="275" fill="#4db5ff">29</text><text x="337" y="275" fill="#4db5ff">30</text><text x="375" y="275" fill="#4db5ff">31</text><text x="413" y="275" fill="#3a4560">1</text>
+  </g>
+  <rect x="480" y="45" width="190" height="125" rx="12" fill="#0b1020" stroke="#1c2a4a" stroke-width="2"/>
+  <text x="498" y="74" font-size="13" fill="#00e5ff" letter-spacing="2">TODAY EVENTS</text>
+  <rect x="498" y="90" width="4" height="26" fill="#00e5ff"/><rect x="510" y="92" width="120" height="8" rx="4" fill="#2a3456"/><rect x="510" y="106" width="60" height="7" rx="3" fill="#1c2a4a"/>
+  <rect x="498" y="128" width="4" height="26" fill="#00e5ff"/><rect x="510" y="130" width="100" height="8" rx="4" fill="#2a3456"/><rect x="510" y="144" width="70" height="7" rx="3" fill="#1c2a4a"/>
+  <rect x="480" y="185" width="190" height="130" rx="12" fill="#0b1020" stroke="#1c2a4a" stroke-width="2"/>
+  <text x="498" y="214" font-size="13" fill="#e8f2ff" letter-spacing="2">UPCOMING</text>
+  <rect x="498" y="230" width="4" height="26" fill="#e8f2ff"/><rect x="510" y="232" width="130" height="8" rx="4" fill="#2a3456"/><rect x="510" y="246" width="50" height="7" rx="3" fill="#1c2a4a"/>
+  <rect x="498" y="268" width="4" height="26" fill="#e8f2ff"/><rect x="510" y="270" width="110" height="8" rx="4" fill="#2a3456"/><rect x="510" y="284" width="65" height="7" rx="3" fill="#1c2a4a"/>
+  <text x="400" y="385" font-size="58" font-weight="bold" fill="url(#ttl)" filter="url(#glow)" letter-spacing="4" text-anchor="middle" font-family="Arial, sans-serif">CYBERCALENDAR</text>
+  <text x="400" y="420" font-size="18" fill="#7c8db0" letter-spacing="4" text-anchor="middle">RAINMETER · GOOGLE CALENDAR SYNC</text>
+</svg>

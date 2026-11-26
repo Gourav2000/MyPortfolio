@@ -80,7 +80,10 @@ function ProjectsBody() {
               <p>{p.desc}</p>
               <div className="tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</div>
               <div className="links">
-                <a className="nbtn" href={p.github} target="_blank" rel="noreferrer">GitHub</a>
+                {p.github && (
+                  <a className="nbtn" href={p.github} target="_blank" rel="noreferrer">GitHub</a>
+                )}
+                {p.status && <span className="pcard-status">{p.status}</span>}
               </div>
             </div>
           </article>
@@ -144,23 +147,31 @@ function PublicationsBody() {
   const s = SECTIONS.publications
   return (
     <>
-      {s.papers.map((p) => (
-        <div className="paper" key={p.title}>
-          <h3>
-            {p.url ? (
-              <a href={p.url} target="_blank" rel="noreferrer">
-                {p.title} <span className="paper-link-icon">↗</span>
-              </a>
-            ) : (
-              p.title
-            )}
-          </h3>
-          <div className="meta">
-            {p.authors} · <i>{p.venue}</i>
-            <span className={`status ${p.status === 'Accepted' ? 'accepted' : ''}`}>{p.status}</span>
-          </div>
-        </div>
-      ))}
+      <div className="pcard-featured-grid">
+        {s.papers.map((p) => (
+          <article className="pcard pcard--featured paper-card" key={p.title}>
+            <div className="pcard-img">
+              <img src={p.image} alt={p.title} loading="lazy" />
+            </div>
+            <div className="pcard-body">
+              <h3>{p.title}</h3>
+              <div className="paper-meta">
+                {p.authors} · <i>{p.venue}</i>
+                <span className={`paper-status ${p.status === 'Accepted' ? 'accepted' : ''}`}>{p.status}</span>
+              </div>
+              {p.desc && <p>{p.desc}</p>}
+              {p.tags && <div className="tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</div>}
+              {p.url && (
+                <div className="links">
+                  <a className="nbtn" href={p.url} target="_blank" rel="noreferrer">
+                    {p.status === 'Accepted' ? 'Conference' : 'Read Paper'}
+                  </a>
+                </div>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
       <a className="nbtn" href={s.scholar} target="_blank" rel="noreferrer" style={{ marginTop: '0.5rem' }}>
         Google Scholar
       </a>

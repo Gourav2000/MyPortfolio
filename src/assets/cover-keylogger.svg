@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Consolas, 'Courier New', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e20"/>
+      <stop offset="1" stop-color="#120a24"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b44dff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2444" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)" opacity="0.6"/>
+
+  <g font-size="22" text-anchor="middle">
+    <rect x="160" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="181" y="112" fill="#5a6788">Q</text><rect x="210" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="231" y="112" fill="#5a6788">W</text><rect x="260" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#b44dff" stroke-width="2" filter="url(#glow)"/><text x="281" y="112" fill="#b44dff">E</text><rect x="310" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="331" y="112" fill="#5a6788">R</text><rect x="360" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="381" y="112" fill="#5a6788">T</text><rect x="410" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#b44dff" stroke-width="2" filter="url(#glow)"/><text x="431" y="112" fill="#b44dff">Y</text><rect x="460" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="481" y="112" fill="#5a6788">U</text><rect x="510" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="531" y="112" fill="#5a6788">I</text><rect x="560" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="581" y="112" fill="#5a6788">O</text><rect x="610" y="80" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="631" y="112" fill="#5a6788">P</text>
+    <rect x="186" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="207" y="170" fill="#5a6788">A</text><rect x="236" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="257" y="170" fill="#5a6788">S</text><rect x="286" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="307" y="170" fill="#5a6788">D</text><rect x="336" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="357" y="170" fill="#5a6788">F</text><rect x="386" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="407" y="170" fill="#5a6788">G</text><rect x="436" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="457" y="170" fill="#5a6788">H</text><rect x="486" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="507" y="170" fill="#5a6788">J</text><rect x="536" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#b44dff" stroke-width="2" filter="url(#glow)"/><text x="557" y="170" fill="#b44dff">K</text><rect x="586" y="138" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="607" y="170" fill="#5a6788">L</text>
+    <rect x="212" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="233" y="228" fill="#5a6788">Z</text><rect x="262" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="283" y="228" fill="#5a6788">X</text><rect x="312" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="333" y="228" fill="#5a6788">C</text><rect x="362" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="383" y="228" fill="#5a6788">V</text><rect x="412" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="433" y="228" fill="#5a6788">B</text><rect x="462" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="483" y="228" fill="#5a6788">N</text><rect x="512" y="196" width="42" height="48" rx="7" fill="#0b1020" stroke="#2a3456" stroke-width="2"/><text x="533" y="228" fill="#5a6788">M</text>
+  </g>
+  <text x="400" y="290" font-size="18" fill="#00e5ff" text-anchor="middle">$ tail -f log.txt</text>
+  <text x="400" y="385" font-size="64" font-weight="bold" fill="url(#ttl)" filter="url(#glow)" letter-spacing="4" text-anchor="middle" font-family="Arial, sans-serif">KEYLOGGER</text>
+  <text x="400" y="420" font-size="18" fill="#7c8db0" letter-spacing="4" text-anchor="middle">SECURITY RESEARCH · PYTHON</text>
+</svg>

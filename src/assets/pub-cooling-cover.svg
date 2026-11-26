@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Consolas, 'Courier New', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e20"/>
+      <stop offset="1" stop-color="#081a26"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#4dff9d"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c2444" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- cooling towers -->
+  <g fill="#0b1020" stroke="#00e5ff" stroke-width="2" filter="url(#glow)">
+    <path d="M95 320 Q125 240 105 160 H185 Q165 240 195 320 Z"/>
+    <path d="M200 320 Q225 255 208 190 H272 Q255 255 280 320 Z"/>
+  </g>
+  <g fill="none" stroke="#7c8db0" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <path d="M125 145 q-10 -18 5 -30 q14 -12 2 -30"/>
+    <path d="M160 145 q-10 -18 5 -30 q14 -12 2 -30"/>
+    <path d="M232 175 q-10 -16 5 -26 q12 -10 2 -26"/>
+  </g>
+  <text x="95" y="350" font-size="13" fill="#00e5ff" letter-spacing="2">INDUSTRIAL COOLING</text>
+
+  <!-- RL loop -->
+  <g filter="url(#glow)">
+    <rect x="350" y="150" width="130" height="50" rx="10" fill="#0b1020" stroke="#4dff9d" stroke-width="1.5"/>
+    <text x="415" y="181" font-size="15" fill="#4dff9d" text-anchor="middle">AGENT</text>
+    <rect x="350" y="270" width="130" height="50" rx="10" fill="#0b1020" stroke="#b44dff" stroke-width="1.5"/>
+    <text x="415" y="301" font-size="15" fill="#b44dff" text-anchor="middle">ENVIRONMENT</text>
+  </g>
+  <g fill="none" stroke="#7c8db0" stroke-width="2">
+    <path d="M485 175 Q540 175 540 235 Q540 295 485 295"/>
+    <path d="M345 295 Q290 295 290 235 Q290 175 345 175"/>
+  </g>
+  <path d="M488 288 L478 295 L488 302 Z" fill="#7c8db0"/>
+  <path d="M342 168 L352 175 L342 182 Z" fill="#7c8db0"/>
+  <text x="550" y="240" font-size="12" fill="#7c8db0">action</text>
+  <text x="226" y="240" font-size="12" fill="#7c8db0">reward</text>
+  <text x="352" y="350" font-size="13" fill="#4dff9d" letter-spacing="2">DEEP RL</text>
+
+  <!-- LLM decision support -->
+  <rect x="610" y="150" width="140" height="110" rx="14" fill="#0b1020" stroke="#ffd24d" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="680" y="180" font-size="14" fill="#ffd24d" text-anchor="middle">LLM ADVISOR</text>
+  <rect x="628" y="195" width="104" height="6" rx="3" fill="#1c2a4a"/>
+  <rect x="628" y="209" width="80" height="6" rx="3" fill="#1c2a4a"/>
+  <rect x="628" y="223" width="94" height="6" rx="3" fill="#1c2a4a"/>
+  <rect x="628" y="237" width="60" height="6" rx="3" fill="#1c2a4a"/>
+  <path d="M540 205 H600" stroke="#ffd24d" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- venue chip -->
+  <rect x="70" y="60" width="210" height="32" rx="16" fill="none" stroke="#ffd24d" filter="url(#glow)"/>
+  <text x="175" y="81" font-size="13" fill="#ffd24d" text-anchor="middle" letter-spacing="1">ISUW 2026 · NEW DELHI</text>
+
+  <text x="70" y="404" font-size="52" font-weight="bold" fill="url(#ttl)" filter="url(#glow)" letter-spacing="6" font-family="Arial, sans-serif">AGENTIC COOLING</text>
+  <text x="72" y="428" font-size="15" fill="#7c8db0" letter-spacing="3">DEEP RL + LLM DECISION SUPPORT</text>
+</svg>
